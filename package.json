@@ -1,0 +1,23 @@
+{
+    "name": "visuelle-carto-ouvrage",
+    "version": "0.1.0",
+    "description": "Local web app to import Excel and GeoPackage point data into nested projects, view it on a 2D map or on georeferenced 3D models, edit it and export it back.",
+    "type": "module",
+    "private": true,
+    "engines": {
+        "node": ">=22.13"
+    },
+    "scripts": {
+        "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js",
+        "test": "node --disable-warning=ExperimentalWarning --test \"test/**/*.test.js\"",
+        "samples": "node scripts/make-samples.js"
+    },
+    "dependencies": {
+        "@fastify/multipart": "^10.1.9",
+        "@fastify/static": "^11.0.0",
+        "cesium": "^1.148.1",
+        "exceljs": "^4.4.0",
+        "fastify": "^5.12.8",
+        "proj4": "^2.23.0"
+    }
+}
